@@ -10,6 +10,13 @@
     git clone https://github.com/madvith/credit-card-fraud-detection.git
     cd credit-card-fraud-detection
     ```
+
+### Dataset Setup
+**Important:** The dataset is too large to be included in the repository.
+1. Download the dataset from Kaggle: [Credit Card Fraud Detection Data](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud/data)
+2. Extract the `creditcard.csv` file.
+3. Place `creditcard.csv` inside the `data/` directory (create the directory if it doesn't exist).
+
 2. Build and start the container:
    ```bash
    docker compose up --build
